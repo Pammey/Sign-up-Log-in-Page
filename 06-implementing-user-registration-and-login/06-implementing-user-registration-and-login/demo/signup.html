@@ -1,0 +1,118 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Pamilerin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <p class="brand">Pamilerin.</p>
+
+            <ul class="nav-links">
+                <li><a href="login.html">Login</a></li>
+                <li><a href="#" class="active">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sign Up Section -->
+    <main class="auth-container">
+
+        <section class="auth-card signup-card">
+
+            <div class="auth-header">
+                <h1>Create an Account</h1>
+                <p>Join us today! Fill in your details to get started.</p>
+            </div>
+
+            <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+
+            <form id="signup-form" class="auth-form">
+
+                <!-- Full Name -->
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Create a password"
+                        required
+                        minlength="8"
+                    >
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm_password"
+                        placeholder="Confirm your password"
+                        required
+                        minlength="8"
+                    >
+                </div>
+
+                <!-- Terms and Conditions -->
+                <label class="terms">
+                    <input type="checkbox" name="terms" required>
+                    <span>
+                        I agree to the
+                        <a href="#" class="auth-link">Terms and Conditions</a>
+                    </span>
+                </label>
+
+                <!-- Submit Button -->
+                <button type="submit" class="auth-button">
+                    Create Account
+                </button>
+
+            </form>
+
+            <!-- Login Link -->
+            <div class="auth-footer">
+                Already have an account?
+                <a href="/login.html" class="auth-link">Login here</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="/script.js" defer></script>
+</body>
+</html>
